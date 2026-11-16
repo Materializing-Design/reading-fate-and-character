@@ -1,0 +1,12 @@
+[submodule "projects/phrenologist"]
+	path = projects/phrenologist
+	url = https://github.com/wysiwyggins/Phrenologist.git
+[submodule "projects/chiromancer"]
+	path = projects/chiromancer
+	url = https://github.com/wysiwyggins/Chiromancer.git
+[submodule "projects/mantic-writer"]
+	path = projects/mantic-writer
+	url = https://github.com/wysiwyggins/mantic-writer.git
+[submodule "projects/cootie"]
+	path = projects/cootie
+	url = https://github.com/wysiwyggins/Cootie.git
