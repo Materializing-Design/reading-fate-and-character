@@ -28,11 +28,9 @@ This was a combination video on a crt and a touch tone phone used to interact wi
 
 - What about fortune telling, palm reading, astrology, tarot, etc outside of games? Personality tests? As kitsch vs something serious?
 
-- The NES has no real-time clock. How did you make daily horoscopes in Electronic Sweet-N-Fun work, and what did that constraint do to the idea of a "daily" fortune?
+- How did you write the horoscope and compatibility text? Did you imitate a particular magazine or toy voice?
 
-- How did you write the horoscope and compatibility text? Did you imitate a particular magazine voice?
-
-- Is the love compatibility score deterministic, so the same two names always get the same result? Did you think about kids testing the machine by feeding it names over and over, the way people do with love calculators?
+- Is the love compatibility score deterministic, so the same two names always get the same result? Did you imagine kids testing the machine by feeding it names over and over, the way people do with love calculators?
 
 - What did the dead ends look like on these projects? Are there abandoned versions, unused fortune text, or hardware that didn't work?
 
