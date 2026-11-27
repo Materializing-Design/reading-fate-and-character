@@ -1,7 +1,7 @@
 ---
 Author: Wiley Wiggins
 Date: 2026-11-16
-Project: MDM Collection
+Project: Reading Fate and Character
 ---
 
 
