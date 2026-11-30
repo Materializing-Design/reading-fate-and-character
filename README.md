@@ -16,10 +16,11 @@ The selected repositories are all short interactive prototypes related to ideas 
 | Chiromancer | `projects/chiromancer` | `journal/` |
 | mantic-writer | `projects/mantic-writer` | `journal/` |
 | Cootie (game-a-week #7) | `projects/cootie` | `journal/` |
+| *Prehistory* (geomancy, word, judge) | `projects/prehistory` | `PROVENANCE.md` (unversioned sketches, plain directories) |
 
 ## Layout
 
-- `projects/` — submodules (independent repos, pinned to specific commits)
+- `projects/` — submodules (independent repos, pinned to specific commits), plus `projects/prehistory/` for unversioned ancestor sketches copied in as plain directories
 - `annotations/` — annotations citing journal entries and commit SHAs
 - `analysis/` — scripts that extract journals and git logs; output in `analysis/data/`
 - `viz/` — visualizers built on that data
