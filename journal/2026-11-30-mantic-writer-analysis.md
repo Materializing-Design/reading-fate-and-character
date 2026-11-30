@@ -4,6 +4,8 @@ Date: 2026-11-30
 Project: Reading Fate and Character
 ---
 
+![Mantic Writer](../projects/mantic-writer/journal/images/IMG_6482.jpg)
+
 # Mantic Writer: reading the archive against itself
 
 This is the first attempt at a project analysis for the collection. It reads the design journal of [mantic-writer](../projects/mantic-writer) against its commit history, using the [Method for Design Materialization](https://materializing.design/mdm), and works through the questions set out in the [research intent](../analysis/README.md). I start with mantic-writer because it is the most recent project, the most fully journaled, and the one whose final entry already asks an analytic question: "how much the original concept of this survived in the 'let's just make it into an interaction that feels good' transformation" ([2026-11-29-party](../projects/mantic-writer/journal/2026-11-29-party.md)).
@@ -37,10 +39,10 @@ Commits are cited as `mantic-writer@sha` and journal entries by file, following 
 | Date | Commits (±lines, main files) | Journal | Event |
 | --- | --- | --- | --- |
 | 2019-10-24 | — | [Greek pattern poems](../projects/prehistory/journal/19-10-24-Greek_pattern_poems.md) | The Technopaegnia link I am referring to in 11-11 |
-| 2024-04 -> 05 | DG `936b9aa` (04-27), `3fa47bd` (05-07): geomancy passes its figure on as the "judge", DG `b94cb70`, `fe28e18` (05-08 -> 10): OSC/DMX light code | — | *Prehistory in Didaktik Gama.* Light code never set up |
+| 2024-04 -> 05 | DG `936b9aa` (04-27), `3fa47bd` (05-07): geomancy passes its figure on as the "judge", DG `b94cb70`, `fe28e18` (05-08 -> 10): OSC/DMX light code | — | *Prehistory in Didaktik Gama.* Light code never tested |
 | 2024-04-25, 05-10 | — | [show essay drafts](../projects/prehistory/journal/2024-04-25.md) | The Libuše tileset named after a prophetess who lives with "the past below and the future above", glyphs as "symbols with intrinsic meanings" |
 | 2024-06-15 | — | [studio notes 6-15-24](../projects/prehistory/journal/2024-06-15-studio-notes-6-15-24.md) | A "prophesy generator" that would connect to the geomancy sketch is planned and dropped before the show |
-| 2024-07-01 | — | [studio notes 7-1-24](../projects/prehistory/journal/2024-07-01-studio-notes-7-1-24.md) | Show opens. Visitors "touch roughly" |
+| 2024-07-01 | — | [studio notes 7-1-24](../projects/prehistory/journal/2024-07-01-studio-notes-7-1-24.md) | *Didaktik Gama* show opens. Anticipating that visitors "touch roughly" |
 | 2024-07-19 | "word" sketch (website `/p5/word/`, unversioned, `sketch.js` saved 12:06) | [studio notes](../projects/mantic-writer/journal/2024-07-19-studio-notes.md) | Show has "just wrapped". Words on the grid, imagined in a room with tones and matching light |
 | 2024-07-29 | DG `e0eb72c` "added ideogram generator, 'judge'" (+345 `judge.js`, +182 `nameGenerator.js`, word lists) | [1.3 beta version notes](../projects/prehistory/journal/2024-07-29-didaktik-gama-1.3-beta-version-notes.md) | Titles, glyph hover names and sound added |
 | 2026-02-09 | Website `/p5/judge/` (unversioned): tarot, hexagram and zodiac word lists added | — | Never used |
