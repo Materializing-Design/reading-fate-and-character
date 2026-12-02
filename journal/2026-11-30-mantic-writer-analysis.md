@@ -225,21 +225,7 @@ The last phrase restates the working hypothesis in the intent statement: "an ora
 
 ## Conclusion
 
-Against the topic questions in the intent statement:
-
-1. **What assumptions does the prototype put in the foreground?** That fate can be produced by *seeding*: a hand combined with a planetary hour and run through a deterministic procedure. mantic-writer makes the seed visible, nearly speakable, in a way games normally hide, yet visitors experienced only the theatre. They described "a mystery phrase", not a lexicon.
-2. **Did my thinking move?** Within the project, from *writing* to *reading*, and from "what is it about?" (11-11) to "how much fate before it's a slot machine?" (11-14 onward). The 11-29 verdict, "a little bit mediocre at both the thing it no longer was and the thing it was trying to become", judges fit to context. The fate/character ideas went mostly unjournaled, and the theory in [*The Survival of the Antique*](2026-11-26-The-Survival-of-the-Antique.md) caught up with the build only near the end, on 11-26, two days before the party. Across the lineage some of it is circling: the colour-matched room light, the "touch roughly" lesson and the Technopaegnia reference were all in the 2019 and 2024 record, and none is cited back. An archive I don't reread can't stop me from rediscovering my own findings, which is the strongest argument here for MDM's recoverability.
-3. **Why make an oracle?** The impulse is mine, not the party's: "word" became the *judge* within ten days, probably before anyone had seen it. An oracle is a form a stranger can approach without explanation ("You touch it and it gives you a mystery phrase"), which supports the hunch that it is the default *legible* form for generative text in public. The journals' discomfort suggests the legibility costs something.
-
-## What carries forward
-
-- **Fate sources** (carry-forward question 2). mantic-writer already has a working vocabulary of chord, variation, daily, hourly (planetary), random and quickening, with a readable seed format. `planetaryHours.js` and the seed string are directly reusable in Dungeon Mode Kit, which could show a "planetary hour" the way this sketch shows it in the corner.
-- **`nameGenerator.js`** (carry-forward question 1). The grammar is dungeon-native already (monsters, metals, settings, occupations). The unused tarot, hexagram and zodiac corpora are a ready second grammar for a fortune-teller character creator in the *Ultima* lineage.
-- **Interaction lessons for other projects** (carry-forward question 3):
-  - Two shows now argue against an unprotected potentiometer.
-  - Feedback should be continuous with touch (a thermometer, lights), not a separate loading sequence.
-  - The bystander interview ("what does it do?") worked as a playtest method and should be reused.
-- **If mantic-writer is shown again:** drop the knob, make holding the contacts drive the loader, start the colour light from the old DMX code (`Didaktik-Gama@fe28e18`, *Doors*) instead of from scratch, reconsider whether to show the hour and day all the time instead of on the hour.
+The main finding of this analysis is that my memory of the history of the project misrepresents it— I remember it starting purely as a formal and meditative exercise in building 2 dimensional "written" figures out of my ever-evolving tileset, but ideas about fortune telling and fate were always part of the project. The tileset itself was named "Libuše" by this point, after a mythical Bohemian prophetess who has been reused to different ends through history. Ideas like the colour-matched room light (DMX), and the Technopaegnia reference were rediscovered as if new. The analysis concludes that an archive the designer doesn't reread can't stop them circling around their own findings in longer-term projects, and calls this the strongest argument for MDM's emphasis on recoverability.
 
 ## Method notes for the collection pass
 
