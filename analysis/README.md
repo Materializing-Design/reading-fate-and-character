@@ -10,7 +10,7 @@ With this analysis I want to do two things. First, find out what I learned about
 
 ### Divination as a form of software art
 
-A number of my friends and acquaintances have made interactive artwork that recreates divination rituals or draws on them. Some take their cue from the pop-culture versions of those rituals: horoscopes, personality quizzes, carnival love testers, telephone psychic lines. Rachel Simone Weil's *Electronic Sweet-N-Fun Fortune Teller* (2013) and *Tender Mystic Hotline* (2018) are examples. Playing them, I noticed that what keeps me playing is the feeling of poking at a system to see what it will produce. Divination systems are in some ways close to contemporary programmatic writing, so the two already fit together. I see an awareness of this in the work of Everest Pipkin and Allison Parrish, both of whom I consider mentors.
+A number of my friends and acquaintances have made interactive artwork that recreates divination rituals or draws on them. Some take their cue from the pop-culture versions of those rituals: horoscopes, personality quizzes, carnival love testers, telephone psychic lines. Rachel Simone Weil's *Electronic Sweet-N-Fun Fortune Teller* (2013) and *Tender Mystic Hotline* (2018) are examples. Playing them, I noticed that what keeps me playing is the feeling of poking at a system to see what it will produce. Divination systems are in some ways close to contemporary programmatic writing, so the two already fit together. I see an awareness of this in the work of Everest Pipkin and Allison Parrish, both of whom I consider mentors. What does it mean to tell the future, clearly within the bounds of a game or toy, when no one is under the illusion that the fortune will come true?
 
 ### Oracles built on LLMs
 
@@ -23,7 +23,7 @@ After helping Betelhem build a newer version of the Blessings Generator website,
 
 > **What does it mean that some people's first impulse in making software art is to make an oracle?**
 
-My working hunch is that an oracle stages a confrontation with a machine that seems to be *saying something*, even when it's done as a joke.
+My working hunch is that an oracle stages a confrontation with a machine that seems to be *saying something*, even when it's done as a joke. This is intermingled with the the distorting influence of a moneyed power that pushes technological determinism as an implicit reality, which funds and promotes culture in an effort to absorb and defang its critiques.
 
 ### Fate and character in dungeon games
 
