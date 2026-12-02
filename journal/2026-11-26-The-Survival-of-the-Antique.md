@@ -67,4 +67,4 @@ Williams, Rosalind. 2008. *Notes on the Underground: An Essay on Technology, Soc
 
 [^1]:  Geomancy is a form of fortune telling somewhere between tarot and flipping coins. I made a p5 sketch of it in the project [Didaktik Gama](https://github.com/wysiwyggins/Didaktik-Gama), but without any interpretation and without a journal, so it isn't part of this collection.
 
-[^2]: This is my new, earier way of summing up "the dungeon mode" now: *the allegorical potential of underground spaces in games*.
+[^2]: This is my new, easier way of summing up "the dungeon mode" now: *the allegorical potential of underground spaces in games*.
